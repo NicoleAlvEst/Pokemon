@@ -1,0 +1,58 @@
+body{
+    display:flex;
+    flex-direction: row;
+    height: 100vh;
+    width: 100vw;
+    margin: 0px;
+    overflow: hidden;
+}
+
+.EeveeIni{
+
+    background-color:#eac7a7;
+    border-radius:25px;
+
+}
+.Normal{
+    background-image:url("Imagenes/fondito.jpg");
+    background-position: right;
+    background-repeat:repeat;
+    background-size:auto;
+    color:#633C15;
+    border-radius:65px;
+    text-align: center;
+    
+}
+table{
+    padding: 2%;
+    border-color: #74625f;
+    border-style: groove;
+}
+#links{
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    /* background-color:#7d6954; */
+    border:#7d6954;
+    border-width: 2px ;
+    border-style: groove;
+
+
+}
+
+#tabla{
+    flex: 3;
+    display: flex;
+    place-items: center;
+    overflow: visible;
+}
+#links a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: #633C15;
+    font-weight: bold;
+}

@@ -1,0 +1,49 @@
+body{
+    background-image:url("Imagenes/fondo.png");
+    background-size:cover;
+    font-family: "Press Start 2P", system-ui;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+    text-align:center ;
+    display: flex;
+    flex-direction:column;
+    margin: 0px;
+    padding:0px ;
+    overflow: hidden;
+}
+
+#inicio{
+    display:flex;
+    flex:1;
+    align-items: center;
+    justify-content: center;
+}
+#central{
+    flex:6;
+    padding:40px
+}
+#central #grid{
+    display:grid;
+    flex:7;  
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    margin: 2px;
+
+}
+
+.pokemon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px groove #873232a3;
+    background-color: #ffffff58;
+    align-items:center;   
+}
+#final{
+    flex:1;
+    color: #FFFFFF
+}

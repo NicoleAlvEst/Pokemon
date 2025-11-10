@@ -1,0 +1,167 @@
+body{
+    background-color:#eac7a7;
+    font-family:"Nunito" ;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+}
+
+#Eevee{
+    color: #633C15;
+    
+}
+table{
+    padding: 2%;
+    border-color: #74625f;
+    border-style: groove;
+}
+
+.Normal{
+    background-image:url("Imagenes/fondito.jpg");
+    background-position: right;
+    background-repeat:repeat;
+    background-size:auto;
+    color:#633C15;
+    border-radius:65px;
+    
+}
+.EeveeIni{
+
+    background-color:#eac7a7;
+    border-radius:25px;
+
+}
+.Estadísticas{
+    border-width: 3px;
+    border-style: double;
+    border-color: #6e4f11;
+    
+}
+.Generación{
+    border-width: 3px;
+    border-style: dotted;
+    border-color: #6e4f11;
+   
+}
+h2{
+    color:#633C15
+}
+
+b{
+    color:#633C15
+}
+
+td{
+    text-align:center;
+    
+    
+    
+}
+iframe{
+    float:right;
+    height:900px;
+    width:25%;
+    border-radius: 50px
+}
+th{
+    background-color: #eac7a7;
+    color:#633C15;
+    background-image:url("Imagenes/fondito.jpg");
+    background-attachment: scroll;
+}
+.PS{
+    background-color:#cc6161;
+    color:#633C15;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#633C15;
+    text-align:center
+}
+.Defensa{
+    background-color:#628c5a;
+    color:#633C15;
+    text-align:center
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#633C15;
+    text-align:center
+}
+
+.DefEsp{
+    background-color:#a6ae4a;
+    color:#633C15;
+    text-align:center
+}
+
+.Velocidad{
+    background-color:#e2617b;
+    color:#633C15;
+    text-align:center
+}
+.Total{
+    background-color:#80777c;
+    color:#633C15;
+    text-align:center
+}
+.PSNum{
+    color:#cc6161;
+    text-align:center
+}
+.AtNum{
+    color:#ba8241;
+    text-align:center
+}
+.DefNum{
+    color:#628c5a;
+    text-align:center
+
+}
+.AtEspNum{
+    color:#6f7eef;
+    text-align:center
+}
+.DefEspNum{
+    color:#a6ae4a;
+    text-align:center
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#968c91
+}
+.Vaporeon{
+    color:#5daec6
+}
+.Jolteon{
+    color:#a29829
+}
+.Flareon{
+    color:#BD543A
+}
+.Espeon{
+    color:#926ecc
+}
+.Umbreon{
+    color:#0a0e2b
+}
+.Leafeon{
+    color:#6bc399
+}
+.Glaceon{
+    color:#4a95b2
+}
+.Sylveon{
+    color:#f492a5
+}
+hr{
+    width: 100%;
+    border-width: 2px ;
+    border-style: solid;
+    border-color: #633C15;
+}

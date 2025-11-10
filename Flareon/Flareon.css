@@ -1,0 +1,142 @@
+body{
+    background-color:#f1a881;
+    font-family:"Nunito" ;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal; 
+}
+table{
+    padding: 2%;
+    border-color: #8d5745;
+    border-style:groove;
+    
+}
+#Flareon{
+    color: #ac462c
+}
+iframe{
+    float:right;
+    height:300px;
+    width:20%;
+    border-radius: 20px
+}
+.Fuego{
+    color:#ac462c;
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    border-radius:65px;
+}
+.FlaIni{
+    background-color:#f1a881
+}
+h2{
+    color: #ac462c
+}
+b{
+    color:#ac462c
+}
+td{
+    text-align:center
+}
+
+th{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    color:#ac462c
+
+}
+.Estadísticas{
+    border-width: 3px;
+    border-style: double;
+    border-color: #ac462c;
+}
+.Generación{
+    border-width: 3px;
+    border-style: dotted;
+    border-color: #ac462c;
+}
+.PS{
+    background-color:#cc6161;
+    color:#ac462c;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#2c738f;
+    text-align: center
+
+}
+.Defensa{
+    background-color:#628c5a;
+    color:#ac462c;
+    text-align:center
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#ac462c;
+    text-align:center
+}
+
+.DefEsp{
+    background-color:#a6ae4a;
+    color:#ac462c;
+    text-align:center
+}
+
+.Velocidad{
+    background-color:#e2617b;
+    color:#ac462c;
+    text-align:center
+}
+.Total{
+    background-color:#80777c;
+    color:#ac462c;
+    text-align:center
+}
+.PSNum{
+    color:#cc6161;
+    text-align:center
+}
+.AtNum{
+    color:#ba8241;
+    text-align:center
+}
+.DefNum{
+    color:#628c5a;
+    text-align:center
+
+}
+.AtEspNum{
+    color:#6f7eef;
+    text-align:center
+}
+.DefEspNum{
+    color:#a6ae4a;
+    text-align:center
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#968c91
+}
+
+.FlaImg{
+    color:#2c738f;
+    text-align:center
+}
+.Eevee{
+    color:#633C15
+}
+hr{
+    width: 100%;
+    border-width: 2px ;
+    border-style: solid;
+    border-color: #ac462c;
+}

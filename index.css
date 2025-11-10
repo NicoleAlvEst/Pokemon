@@ -1,0 +1,61 @@
+body{
+    background-image:url("Imagenes/fondo.png");
+    background-position:top;
+    background-size:cover;
+    background-attachment: scroll;
+    font-family:'Pokemon Solid', sans-serif;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+    text-align:center 
+    
+}
+
+#Pokedex{
+    text-align:center 
+}
+
+table{
+    background-color:#d4cec9e3;
+    border: solid; 
+    border-color:#d19a66;
+    padding: 20px 20px 20px 20px;
+    text-align: center;
+    border-radius:25px;
+    border-spacing: 30px;
+}
+
+th, td{
+    border-radius:25px;
+
+}
+
+.Eevee{
+    color: #633C15
+}
+.Vaporeon{
+    color: #5daec6
+}
+.Jolteon{
+    color: #a29829
+}
+.Flareon{
+    
+    color: #BD543A
+}
+.Espeon{
+    color:#926ecc
+}
+.Umbreon{
+    color: #0a0e2b
+}
+.Leafeon{
+    color: #6bc399
+}
+.Glaceon{
+    color: #4a95b2
+}
+.Sylveon{
+    color: #f492a5
+}

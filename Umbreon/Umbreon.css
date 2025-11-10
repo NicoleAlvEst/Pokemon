@@ -1,0 +1,135 @@
+body{
+    background-color:#686c7a;
+    font-family:"Nunito" ;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+}
+table{
+    padding: 2%;
+    border-color: #2c3137;
+    border-style: groove;
+}
+iframe{
+    float:right;
+    height:300px;
+    width:20%;
+    border-radius: 20px
+}
+#Umbreon{
+    color: #181e31
+}
+.Gris{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    border-radius:65px;
+    color:#181e31
+}
+.UmbIni{
+    background-color:#686c7a;
+    border-radius:25px;
+}
+h2{
+    color: #181e31
+}
+b{
+    color:#181e31
+}
+td{
+    text-align:center
+}
+
+th{
+   background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    color:#181e31
+}
+.Estadísticas{
+    border-width: 3px;
+    border-style: double;
+    border-color: #181e31;
+}
+.Generación{
+    border-width: 3px;
+    border-style: dotted;
+    border-color: #181e31;
+}
+.PS{
+    background-color:#cc6161;
+    color:#181e31;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#181e31;
+    text-align: center
+
+}
+.Defensa{
+    background-color:#628c5a;
+    color:#181e31;
+    text-align:center
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#181e31;
+    text-align:center
+}
+
+.DefEsp{
+    background-color:#a6ae4a;
+    color:#181e31;
+    text-align:center
+}
+
+.Velocidad{
+    background-color:#e2617b;
+    color:#181e31;
+    text-align:center
+}
+.Total{
+    background-color:#80777c;
+    color:#181e31;
+    text-align:center
+}
+.PSNum{
+    color:#cc6161;
+    text-align:center
+}
+.AtNum{
+    color:#ba8241;
+    text-align:center
+}
+.DefNum{
+    color:#628c5a;
+    text-align:center
+
+}
+.AtEspNum{
+    color:#6f7eef;
+    text-align:center
+}
+.DefEspNum{
+    color:#a6ae4a;
+    text-align:center
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#968c91
+}
+
+.UmbImg{
+    color:#181e31;
+    text-align:center
+}
+.Eevee{
+    color:#633C15
+}

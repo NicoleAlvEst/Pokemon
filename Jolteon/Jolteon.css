@@ -1,0 +1,141 @@
+body{
+    background-color:#FFF3B0;
+    font-family:"Nunito" ;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+}
+table{
+    padding: 2%;
+    border-color: #74625f;
+    border-style: groove;
+}
+#Jolteon{
+    color: #c5b82c
+}
+.Amarillo{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    border-radius:65px;
+    color:#c5b82c
+}
+.JolIni{
+    background-color:#FFF3B0;
+    border-radius:25px;
+}
+iframe{
+    float:right;
+    height:300px;
+    width:20%;
+    border-radius: 20px
+}
+h2{
+    color: #c5b82c
+}
+b{
+    color:#c5b82c
+}
+td{
+    text-align:center
+}
+
+th{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    color:#c5b82c
+}
+.Estadísticas{
+    border-width: 3px;
+    border-style: double;
+    border-color: #c5b82c;
+}
+.Generación{
+    border-width: 3px;
+    border-style: dotted;
+    border-color: #c5b82c;
+}
+.PS{
+    background-color:#cc6161;
+    color:#f0df23;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#f0df23;
+    text-align: center
+
+}
+.Defensa{
+    background-color:#628c5a;
+    color:#f0df23;
+    text-align:center
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#f0df23;
+    text-align:center
+}
+
+.DefEsp{
+    background-color:#a6ae4a;
+    color:#f0df23;
+    text-align:center
+}
+
+.Velocidad{
+    background-color:#e2617b;
+    color:#f0df23;
+    text-align:center
+}
+.Total{
+    background-color:#80777c;
+    color:#f0df23;
+    text-align:center
+}
+.PSNum{
+    color:#cc6161;
+    text-align:center
+}
+.AtNum{
+    color:#ba8241;
+    text-align:center
+}
+.DefNum{
+    color:#628c5a;
+    text-align:center
+
+}
+.AtEspNum{
+    color:#6f7eef;
+    text-align:center
+}
+.DefEspNum{
+    color:#a6ae4a;
+    text-align:center
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#968c91
+}
+
+.JolImg{
+    color:#478366;
+    text-align:center
+}
+.Eevee{
+    color:#633C15
+}
+hr{
+    width: 100%;
+    border-width: 2px ;
+    border-style: solid;
+    border-color: #c5b82c;
+}

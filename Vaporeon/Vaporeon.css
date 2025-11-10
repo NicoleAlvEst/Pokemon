@@ -1,0 +1,142 @@
+body{
+    background-color:#a7d8ea;
+    font-family:"Nunito" ;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+}
+table{
+    padding: 2%;
+    border-color: #53798a;
+    border-style: groove;
+}
+iframe{
+    float:right;
+    height:300px;
+    width:20%;
+    border-radius: 20px
+}
+#Vaporeon{
+    color: #107496
+}
+.Azul{
+   background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    border-radius:65px;
+    color:#107496
+}
+.VapoIni{
+    background-color:#a7d8ea;
+    border-radius:25px;
+}
+h2{
+    color: #107496
+}
+b{
+    color:#107496
+}
+td{
+    text-align:center
+}
+
+th{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    color:#115971
+}
+
+.Estadísticas{
+    border-width: 3px;
+    border-style: double;
+    border-color: #115971;
+}
+.Generación{
+    border-width: 3px;
+    border-style: dotted;
+    border-color: #115971;
+}
+.PS{
+    background-color:#cc6161;
+    color:#115971;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#115971;
+    text-align: center
+
+}
+.Defensa{
+    background-color:#628c5a;
+    color:#115971;
+    text-align:center
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#115971;
+    text-align:center
+}
+
+.DefEsp{
+    background-color:#a6ae4a;
+    color:#115971;
+    text-align:center
+}
+
+.Velocidad{
+    background-color:#e2617b;
+    color:#115971;
+    text-align:center
+}
+.Total{
+    background-color:#80777c;
+    color:#115971;
+    text-align:center
+}
+.PSNum{
+    color:#cc6161;
+    text-align:center
+}
+.AtNum{
+    color:#ba8241;
+    text-align:center
+}
+.DefNum{
+    color:#628c5a;
+    text-align:center
+
+}
+.AtEspNum{
+    color:#6f7eef;
+    text-align:center
+}
+.DefEspNum{
+    color:#a6ae4a;
+    text-align:center
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#80777c
+}
+
+.VapoImg{
+    color:#107496;
+    text-align:center
+}
+.Eevee{
+    color:#633C15
+}
+hr{
+    width: 100%;
+    border-width: 2px ;
+    border-style: solid;
+    border-color: #107496;
+}

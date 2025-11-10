@@ -1,0 +1,144 @@
+body{
+    background-color:#cdeae8;
+    font-family:"Nunito" ;
+    font-size: 18px;
+    font-weight: normal;
+    font-style: normal;
+    font-variant: normal;
+}
+iframe{
+    float:right;
+    height:300px;
+    width:20%;
+    border-radius: 20px
+}
+table{
+    padding: 2%;
+    border-color: #355a64;
+    border-style:groove;
+}
+#Glaceon{
+    color: #2c738f
+}
+.Hielo{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    border-radius:65px;
+    color:#2c738f;
+
+}
+.GlaIni{
+    background-color:#cdeae8;
+    border-radius:25px;
+
+}
+h2{
+    color: #2c738f
+}
+b{
+    color:#2c738f
+}
+td{
+    text-align:center
+}
+
+th{
+    background-image:url("Imagenes/fondo.jpg");
+    background-position:center;
+    background-repeat:repeat;
+    background-size:contain;
+    color:#2c738f
+}
+.Estadísticas{
+    border-width: 3px;
+    border-style: double;
+    border-color: #2c738f;
+}
+.Generación{
+    border-width: 3px;
+    border-style: dotted;
+    border-color: #2c738f;
+}
+
+.PS{
+    background-color:#cc6161;
+    color:#2c738f;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#2c738f;
+    text-align: center
+
+}
+.Defensa{
+    background-color:#628c5a;
+    color:#2c738f;
+    text-align:center
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#2c738f;
+    text-align:center
+}
+
+.DefEsp{
+    background-color:#a6ae4a;
+    color:#2c738f;
+    text-align:center
+}
+
+.Velocidad{
+    background-color:#e2617b;
+    color:#2c738f;
+    text-align:center
+}
+.Total{
+    background-color:#80777c;
+    color:#2c738f;
+    text-align:center
+}
+.PSNum{
+    color:#cc6161;
+    text-align:center
+}
+.AtNum{
+    color:#ba8241;
+    text-align:center
+}
+.DefNum{
+    color:#628c5a;
+    text-align:center
+
+}
+.AtEspNum{
+    color:#6f7eef;
+    text-align:center
+}
+.DefEspNum{
+    color:#a6ae4a;
+    text-align:center
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#968c91
+}
+
+.GlaImg{
+    color:#2c738f;
+    text-align:center
+}
+.Eevee{
+    color:#633C15
+}
+hr{
+    width: 100%;
+    border-width: 2px ;
+    border-style: solid;
+    border-color: #2c738f;
+}

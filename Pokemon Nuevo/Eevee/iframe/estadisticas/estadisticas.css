@@ -1,0 +1,104 @@
+body{
+    text-align: center;
+    display:flex;
+    flex-direction: column
+}
+#main{
+    flex: 9;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr;
+    place-items: center;
+    overflow: visible;
+}
+th{
+    color:#633C15;
+}
+.PS{
+    background-color:#cc6161;
+    color:#631515;
+    text-align:center
+}
+.Ataque{
+    background-color:#ba8241;
+    color:#726CA8;
+
+
+}
+.Defensa{
+    background-color:#7eaf74;
+    color:#736ca5;
+
+
+
+}
+.AtEsp{
+    background-color:#6f7eef;
+    color:#726CA8;
+
+}
+
+.DefEsp{
+    background-color:#b9c06d;
+    color:#726CA8;
+
+}
+th{
+    background-color: #eac7a7;
+    color:#633C15;
+    background-image:url("Imagenes/fondito.jpg");
+    background-attachment: scroll;
+}
+.Velocidad{
+    background-color:#e2617b;
+    color:#726CA8;
+
+}
+.Total{
+    background-color:#998891;
+    color:#aaa5d1;
+
+}
+.PSNum{
+    color:#cc6161;
+
+}
+.AtNum{
+    color:#ba8241;
+
+}
+.DefNum{
+    color:#628c5a;
+
+
+}
+.AtEspNum{
+    color:#6f7eef;
+
+}
+.DefEspNum{
+    color:#a6ae4a;
+
+}
+.VeloNum{
+    color:#e2617b
+}
+.TotalNum{
+    color:#968c91
+}
+b{
+    text-align:center;
+}
+h2{
+    color:#633C15;
+}
+#tabla{
+    display:flex;
+    flex-direction: column;
+    flex:1;
+}
+#link{
+    display:flex;
+    flex-direction: column;
+    flex:1;
+}
